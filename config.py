@@ -38,10 +38,10 @@ CHANNEL_ID = -1001755253960
 
 # Users must join all of these. Add or remove lines freely. [] = disabled.
 FORCE_SUB_CHANNELS = [
-    -1001899642588,
-    -1001805062507,
-    -1001875235422,
-    -1001834823601,
+    -1001833258305,
+    -1001652563648,
+    -1001868733003,
+    -1001578726220,
 ]
 
 # Placeholders: {first} {last} {username} {mention} {id}
@@ -86,7 +86,7 @@ DISABLE_CHANNEL_BUTTON = False     # True = no share button on channel posts
 BOTS = [
     {
         "name": "Bot1",
-        "token": "7694932623:AAEctAHyFB-iPJQMYzPP_suRAo5uV4pZ5tw",
+        "token": "7694932623:AAG6Ipr6hztqUhG_xVw6JrITFPWqwGo5M-Q",
         "database_url": "mongodb+srv://Sadacaren4:alpha3720@nakflixtvbot.vtjzajt.mongodb.net/?retryWrites=true&w=majority",
         "database_name": "nakflixtvbot",
     },
