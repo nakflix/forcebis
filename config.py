@@ -100,14 +100,14 @@ BOTS = [
 
     {
         "name": "Bot7",
-        "token": "8133651157:AAH9DNTgp_XNvQlLI8kPRmr-3UsYmvTzoO8",
+        "token": "8133651157:AAFmUYe-UxT7NC4A_7LFw5lWsDD1Yid_C6g",
         "database_url": "mongodb+srv://nakflix254:alpha3720@nakflixlink8bot.5r7ljcz.mongodb.net/?retryWrites=true&w=majority",
         "database_name": "nakflixlink8bot",
     },
 
     {
         "name": "Bot8",
-        "token": "7968770374:AAFjjoKugRTk01kFOK4Yb8Z6RSNyhE4TlHY",
+        "token": "7968770374:AAFyhmrxsQJWRmJzGo9B7G1AGNdnU712sTI",
         "database_url": "mongodb+srv://Alphanakflix:alpha3720@netflixtvshowsbot.wrc5c.mongodb.net/?retryWrites=true&w=majority",
         "database_name": "netflixtvshowsbot",
     },
