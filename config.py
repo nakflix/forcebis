@@ -93,7 +93,7 @@ BOTS = [
 
     {
         "name": "Bot2",
-        "token": "5597141630:AAHTL7DTE_eoEFyI3cua8bSJflYKRHKyIoo",
+        "token": "5597141630:AAHFLqexXzy_k0gXWSh4yLGmMDNmk2E5N6o",
         "database_url": "mongodb+srv://Alpha:Alpha3720@nakflixsharing1bot.9ciac.mongodb.net/?retryWrites=true&w=majority",
         "database_name": "Nakflixsharing1bot",
     },
